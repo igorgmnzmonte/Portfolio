@@ -140,6 +140,8 @@
     dXp: "Experiência",
     dWork: "Projetos",
     dContact: "Contato",
+    dSound: "Som",
+    soundLabel: "Sons ao passar o mouse",
   };
 
   const root = document.documentElement;
