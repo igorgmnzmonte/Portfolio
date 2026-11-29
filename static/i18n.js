@@ -80,6 +80,8 @@
     workEyebrow: "04 — Projetos",
     workTitle: "Três coisas que valem abrir.",
     live: "Ver no ar",
+    more: "Ver mais",
+    less: "Ver menos",
     repo: "Repositório",
     moreGh: "Todos os meus repositórios",
     wmtOpenLabel: "Abrir o WorthMyTime",

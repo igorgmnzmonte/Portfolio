@@ -311,6 +311,26 @@ h1, h2, h3, p { margin: 0; }
 .btn--sm { padding: .6rem 1rem; font-size: .9rem; box-shadow: 3px 3px 0 0 var(--ink); }
 .btn svg { width: 17px; height: 17px; fill: currentColor; flex: none; }
 .btn svg.stroke { fill: none; stroke: currentColor; stroke-width: 2.2; stroke-linecap: round; stroke-linejoin: round; }
+/* "Ver mais" nos cartões menores */
+.more { margin-top: .9rem; }
+.more summary {
+  list-style: none; display: inline-flex; align-items: center; gap: .45rem;
+  font-weight: 700; font-size: .95rem; cursor: pointer;
+  border-bottom: 2px solid var(--ink); padding-bottom: 1px;
+}
+.more summary::-webkit-details-marker { display: none; }
+.more summary::after {
+  content: ""; width: 7px; height: 7px; margin-top: -3px;
+  border-right: 2px solid currentColor; border-bottom: 2px solid currentColor;
+  transform: rotate(45deg); transition: transform .2s var(--ease);
+}
+.more[open] summary::after { transform: rotate(-135deg); margin-top: 3px; }
+.more summary:hover { background: var(--ink); color: var(--surface); }
+.more .more__close, .more[open] .more__open { display: none; }
+.more[open] .more__close { display: inline; }
+.more[open] .job__points { animation: rise .35s var(--ease) both; }
+.more .job__points { margin-top: .8rem; }
+
 .work__more { margin-top: clamp(1.75rem, 4vh, 2.5rem); text-align: center; }
 
 /* projeto em destaque: imagem e texto lado a lado */
