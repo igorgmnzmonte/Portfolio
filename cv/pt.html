@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Igor Monte — Currículo</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="head">
+    <div>
+      <h1>Igor André Gimenez<br>de Oliveira Monte</h1>
+      <p class="role">Estudante de Engenharia de Software<br>Estágio em Front-end, Back-end, Full Stack ou QA</p>
+    </div>
+    <div class="contact">
+      João Pessoa, PB, Brasil<br>
+      (83) 9.9619-3509<br>
+      <a href="mailto:igorgmnzmonte@gmail.com">igorgmnzmonte@gmail.com</a><br>
+      <a href="https://linkedin.com/in/igorgmnzmonte">linkedin.com/in/igorgmnzmonte</a><br>
+      <a href="https://github.com/igorgmnzmonte">github.com/igorgmnzmonte</a><br>
+      <a href="https://igorgmnzmonte.github.io/Portfolio/">igorgmnzmonte.github.io/Portfolio</a>
+    </div>
+  </header>
+
+  <section>
+    <h2>Resumo profissional</h2>
+    <p class="summary">
+      Graduando em Engenharia de Software no IFPB com formação técnica em Comércio. Combino visão de processos de
+      negócios com o desenvolvimento de aplicações Web (Python, Next.js, TypeScript, JavaScript) e foco na escrita de
+      código limpo. Possuo experiência prática no desenvolvimento de sistemas web em produção, integração de APIs e
+      testes automatizados. Atualmente sou pesquisador extensionista no InovaAF, em formação para a equipe de QA.
+      Busco oportunidade de estágio em Engenharia de Software para contribuir com equipes ágeis e evoluir na
+      construção de soluções escaláveis.
+    </p>
+  </section>
+
+  <section>
+    <h2>Experiência profissional</h2>
+    <div class="item">
+      <div class="item__top"><h3>Pesquisador Extensionista <span>| InovaAF — IFPB / FEESC</span></h3><span class="when">11/2026 – Atualmente</span></div>
+      <ul class="pts">
+        <li>Estudante extensionista pelo IFPB e pesquisador do projeto InovaAF, por meio da FEESC.</li>
+        <li>Em formação para integrar a equipe de Quality Assurance: planejamento de testes, automação e validação de requisitos.</li>
+      </ul>
+    </div>
+    <div class="item">
+      <div class="item__top"><h3>Membro da Equipe de Projetos <span>| UniSigma Consultoria (Empresa Júnior IFPB)</span></h3><span class="when">07/2026 – Atualmente</span></div>
+      <ul class="pts">
+        <li>Atuação direta no desenvolvimento e gestão de projetos tecnológicos para clientes reais, aplicando práticas de Engenharia de Software e metodologias ágeis (Scrum/Kanban).</li>
+        <li>Levantamento de requisitos e comunicação com stakeholders para entendimento de regras de negócio e planejamento de entregas.</li>
+        <li>Participação também na área comercial: por se tratar de uma EJ, todos prospectam e contribuem para o progresso da empresa.</li>
+      </ul>
+    </div>
+    <div class="item">
+      <div class="item__top"><h3>Jovem Aprendiz – Suporte Operacional <span>| AeC Centro de Contatos (Operação Mercado Livre)</span></h3><span class="when">04/2025 – 09/2025</span></div>
+      <ul class="pts">
+        <li>Suporte e atendimento especializado para a operação PDD (Ponto de Entrega e Devolução), garantindo eficiência na logística reversa e last mile.</li>
+        <li>Utilização diária de sistemas de CRM e ferramentas operacionais para rastreamento, diagnóstico e resolução de incidentes.</li>
+        <li>Priorização de chamados e comunicação assertiva entre clientes, motoristas e centros de distribuição.</li>
+      </ul>
+    </div>
+    <div class="item">
+      <div class="item__top"><h3>Estagiário de Atendimento <span>| Dimex Distribuição (Casatudo)</span></h3><span class="when">08/2024 – 12/2024</span></div>
+      <ul class="pts">
+        <li>Atendimento direto ao cliente e suporte ágil na resolução de problemas em ambiente multifuncional.</li>
+        <li>Escuta ativa, gerenciamento de prioridades e adaptabilidade operacional sob pressão.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section>
+    <h2>Projetos de software</h2>
+    <div class="item">
+      <div class="item__top"><h3>SIRA <span>| Sistema de Reserva de Salas e Equipamentos</span></h3><span class="when">2026 · sira-jet.vercel.app</span></div>
+      <p class="stack">Next.js 16, React 19, TypeScript, Supabase, Tailwind CSS, Vitest, Playwright, Vercel</p>
+      <ul class="pts">
+        <li>Aplicação Full Stack em produção voltada à gestão de ativos acadêmicos no IFPB, com controle de acesso RBAC, autenticação 2FA (TOTP) e fluxo de reservas com hold temporário.</li>
+        <li>Desenvolvimento da Central de Notificações e do Painel Administrativo de KPIs, com agregação via RPCs no Supabase Postgres, revalidação de cache e estado global (TanStack Query/Zustand).</li>
+        <li>Pipeline de CI/CD com GitHub Actions e Husky, além de testes automatizados (unitários, BDD com Cucumber, E2E com Playwright e acessibilidade WCAG 2.2 AA).</li>
+      </ul>
+    </div>
+    <div class="item">
+      <div class="item__top"><h3>WorthMyTime <span>| Painel de Educação Financeira</span></h3><span class="when">2026 · igorgmnzmonte.github.io/WorthMyTime</span></div>
+      <p class="stack">HTML5, CSS3, JavaScript (vanilla) · Zero dependências</p>
+      <ul class="pts">
+        <li>Painel interativo que converte preços, financiamentos e assinaturas em horas, dias ou meses de trabalho, com base no salário e na escala reais do usuário (5x2, 6x1, 12x36).</li>
+        <li>Simulador de financiamento com juros compostos (Tabela Price / Sistema Francês), separando o custo do bem do custo dos juros.</li>
+        <li>Comparação de poder de compra entre países e controle de assinaturas, com manipulação do DOM em tempo real e estados sincronizados, rodando 100% no navegador.</li>
+        <li>Extensão para Chrome complementar, mantida em repositório próprio (WorthMyTimeExtension).</li>
+      </ul>
+    </div>
+    <div class="item">
+      <div class="item__top"><h3>Porygon Lab <span>| Pokédex &amp; Gerenciamento de Times</span></h3><span class="when">Feito no 1º período</span></div>
+      <p class="stack">Python, Flask, SQLAlchemy, JavaScript, HTML5/CSS3, Git</p>
+      <ul class="pts">
+        <li>Aplicação Web Full Stack com arquitetura em camadas para catalogação e filtragem dinâmica, utilizando Flask, ORM (SQLAlchemy) e ingestão de CSVs.</li>
+        <li>Autenticação de usuários (gestão de sessões e rotas protegidas), sistema de favoritos e CRUD de times com validação de regras de negócio.</li>
+        <li>Interface responsiva com busca e filtragem em tempo real em JavaScript puro; requisitos modelados com diagramas de casos de uso (UML).</li>
+      </ul>
+    </div>
+  </section>
+
+  <section>
+    <h2>Competências técnicas</h2>
+    <dl class="skills">
+      <dt>Linguagens</dt><dd>TypeScript, JavaScript (ES6+), Python, Java, SQL, HTML5, CSS3</dd>
+      <dt>Front-end</dt><dd>React, Next.js (App Router), Tailwind CSS, TanStack Query, Zustand, WCAG 2.2</dd>
+      <dt>Back-end &amp; Dados</dt><dd>Flask, Supabase (Postgres, RLS, RPCs, Auth, Storage), SQLAlchemy, SQLite, REST APIs</dd>
+      <dt>Testes &amp; Qualidade</dt><dd>Playwright, Vitest, Cucumber (BDD), Node Test Runner, ESLint, Prettier</dd>
+      <dt>Ferramentas &amp; DevOps</dt><dd>Git, GitHub, GitHub Actions (CI/CD), Husky, Vercel, VS Code, Linux</dd>
+      <dt>Fundamentos</dt><dd>Engenharia de Requisitos, Banco de Dados I, POO com Java, Redes de Computadores, Gestão de Processos de Negócio, Estrutura de Dados, UML, Scrum, Kanban</dd>
+    </dl>
+  </section>
+
+  <section class="two">
+    <div>
+      <h2>Formação acadêmica</h2>
+      <ul class="plain">
+        <li><strong>Bacharelado em Engenharia de Software</strong><span>Instituto Federal da Paraíba (IFPB) · 3º período · Previsão: 2029</span></li>
+        <li><strong>Técnico em Comércio</strong><span>ECIT João Roberto Borges de Souza · Concluído em 2024</span></li>
+      </ul>
+    </div>
+    <div>
+      <h2>Certificações e idiomas</h2>
+      <ul class="plain">
+        <li><strong>Fundamentos de Python para Data Science (64h)</strong><span>Data Science Academy · Aproveitamento: 93% · 2026</span></li>
+        <li><strong>Linux Essentials</strong><span>NDG / Cisco Networking Academy · 2026</span></li>
+        <li><strong>Idiomas</strong><span>Português (nativo) · Inglês (intermediário)</span></li>
+      </ul>
+    </div>
+  </section>
+</body>
+</html>

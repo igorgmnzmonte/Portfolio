@@ -1,0 +1,45 @@
+/* Currículo para impressão (A4) — mesma identidade do portfólio, sóbrio para recrutadores e ATS */
+@page { size: A4; margin: 14mm 16mm; }
+* { box-sizing: border-box; }
+html { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+body {
+  margin: 0; color: #161616;
+  font-family: "Space Grotesk", Arial, sans-serif; font-size: 10pt; line-height: 1.45;
+}
+a { color: inherit; text-decoration: none; }
+h1, h2, h3, p, ul { margin: 0; }
+
+.head { display: flex; justify-content: space-between; align-items: flex-end; gap: 12mm; border-bottom: 2px solid #161616; padding-bottom: 4mm; }
+.head h1 { font-size: 24pt; line-height: 1; letter-spacing: -.03em; text-transform: uppercase; }
+.head .role { margin-top: 2mm; font-size: 10.5pt; font-weight: 500; white-space: nowrap; }
+.contact { text-align: right; font-size: 8.8pt; line-height: 1.55; }
+
+section { margin-top: 5mm; }
+h2 {
+  display: inline-block; font-size: 9pt; letter-spacing: 0; text-transform: uppercase; font-variant-ligatures: none;
+  background: #161616; color: #fff; padding: .6mm 2.4mm; border-radius: 1.5mm; margin-bottom: 2.4mm;
+}
+.summary { text-align: justify; }
+
+.item { margin-bottom: 3.2mm; break-inside: avoid; }
+.item__top { display: flex; justify-content: space-between; gap: 6mm; }
+.item h3 { font-size: 10.5pt; }
+.item h3 span { font-weight: 400; }
+.when { white-space: nowrap; font-size: 9pt; color: #555; }
+.stack { font-size: 8.8pt; color: #555; font-style: italic; }
+ul.pts { padding-left: 4.5mm; margin-top: 1mm; }
+ul.pts li { margin-bottom: .6mm; }
+
+dl.skills { display: grid; grid-template-columns: 38mm 1fr; gap: 1.2mm 4mm; margin: 0; }
+dl.skills dt { font-weight: 700; }
+dl.skills dd { margin: 0; }
+
+.two { display: grid; grid-template-columns: 1fr 1fr; gap: 8mm; }
+ul.plain { list-style: none; padding: 0; }
+ul.plain li { margin-bottom: 1.6mm; }
+ul.plain span { display: block; font-size: 9pt; color: #555; }
+
+@media screen {
+  body { max-width: 210mm; margin: 10mm auto; padding: 14mm 16mm; background: #fff; box-shadow: 4px 4px 0 #161616; border: 2px solid #161616; border-radius: 14px; }
+  html { background: #f6f5f1; }
+}

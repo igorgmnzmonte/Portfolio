@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Igor Monte — Résumé</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="head">
+    <div>
+      <h1>Igor André Gimenez<br>de Oliveira Monte</h1>
+      <p class="role">Software Engineering Student<br>Open to Front-end, Back-end, Full Stack and QA internships</p>
+    </div>
+    <div class="contact">
+      João Pessoa, PB, Brazil<br>
+      +55 (83) 99619-3509<br>
+      <a href="mailto:igorgmnzmonte@gmail.com">igorgmnzmonte@gmail.com</a><br>
+      <a href="https://linkedin.com/in/igorgmnzmonte">linkedin.com/in/igorgmnzmonte</a><br>
+      <a href="https://github.com/igorgmnzmonte">github.com/igorgmnzmonte</a><br>
+      <a href="https://igorgmnzmonte.github.io/Portfolio/">igorgmnzmonte.github.io/Portfolio</a>
+    </div>
+  </header>
+
+  <section>
+    <h2>Summary</h2>
+    <p class="summary">
+      Software Engineering undergraduate at IFPB (Federal Institute of Paraíba) with a technical degree in Commerce.
+      I combine an understanding of business processes with web application development (Python, Next.js, TypeScript,
+      JavaScript) and a focus on clean code. Hands-on experience building production web systems, integrating APIs and
+      writing automated tests. Currently an extension researcher at InovaAF, training to join the QA team. Seeking a
+      Software Engineering internship to contribute to agile teams and grow in building scalable solutions.
+    </p>
+  </section>
+
+  <section>
+    <h2>Experience</h2>
+    <div class="item">
+      <div class="item__top"><h3>Extension Researcher <span>| InovaAF — IFPB / FEESC</span></h3><span class="when">11/2026 – Present</span></div>
+      <ul class="pts">
+        <li>Extension student at IFPB and researcher on the InovaAF project, through FEESC.</li>
+        <li>Training to join the Quality Assurance team: test planning, automation and requirements validation.</li>
+      </ul>
+    </div>
+    <div class="item">
+      <div class="item__top"><h3>Project Team Member <span>| UniSigma Consultoria (IFPB Junior Enterprise)</span></h3><span class="when">07/2026 – Present</span></div>
+      <ul class="pts">
+        <li>Development and management of technology projects for real clients, applying Software Engineering practices and agile methods (Scrum/Kanban).</li>
+        <li>Requirements gathering and communication with stakeholders to understand business rules and plan deliveries.</li>
+        <li>Also active in sales: as a junior enterprise, every member prospects clients and contributes to the company's growth.</li>
+      </ul>
+    </div>
+    <div class="item">
+      <div class="item__top"><h3>Young Apprentice – Operations Support <span>| AeC Contact Center (Mercado Livre operation)</span></h3><span class="when">04/2025 – 09/2025</span></div>
+      <ul class="pts">
+        <li>Specialized support for the PDD (drop-off and return point) operation, ensuring efficiency in reverse logistics and last-mile delivery.</li>
+        <li>Daily use of CRM systems and operational tools to track, diagnose and resolve incidents.</li>
+        <li>Ticket prioritization and clear communication between customers, drivers and distribution centers.</li>
+      </ul>
+    </div>
+    <div class="item">
+      <div class="item__top"><h3>Customer Service Intern <span>| Dimex Distribuição (Casatudo)</span></h3><span class="when">08/2024 – 12/2024</span></div>
+      <ul class="pts">
+        <li>Direct customer service and quick problem solving in a multi-functional environment.</li>
+        <li>Active listening, priority management and adaptability under pressure.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section>
+    <h2>Projects</h2>
+    <div class="item">
+      <div class="item__top"><h3>SIRA <span>| Room and Equipment Reservation System</span></h3><span class="when">2026 · sira-jet.vercel.app</span></div>
+      <p class="stack">Next.js 16, React 19, TypeScript, Supabase, Tailwind CSS, Vitest, Playwright, Vercel</p>
+      <ul class="pts">
+        <li>Full-stack application in production for managing IFPB's academic assets, with RBAC access control, 2FA (TOTP) and a reservation flow with temporary holds.</li>
+        <li>Built the Notification Center and the KPI Admin Dashboard using database aggregation through Supabase Postgres RPCs, cache revalidation and global state (TanStack Query/Zustand).</li>
+        <li>CI/CD pipeline with GitHub Actions and Husky, plus automated tests: unit, BDD with Cucumber, E2E with Playwright and WCAG 2.2 AA accessibility.</li>
+      </ul>
+    </div>
+    <div class="item">
+      <div class="item__top"><h3>WorthMyTime <span>| Personal Finance Dashboard</span></h3><span class="when">2026 · igorgmnzmonte.github.io/WorthMyTime</span></div>
+      <p class="stack">HTML5, CSS3, JavaScript (vanilla) · Zero dependencies</p>
+      <ul class="pts">
+        <li>Interactive dashboard that converts prices, loans and subscriptions into hours, days or months of work, based on the user's real salary and shift (5x2, 6x1, 12x36).</li>
+        <li>Loan simulator using compound interest (Price table / French amortization), separating the cost of the item from the cost of interest.</li>
+        <li>Global purchasing-power comparison and a subscriptions tracker with real-time DOM updates and synchronized state, running fully client-side.</li>
+        <li>Companion Chrome extension, maintained in a separate repository (WorthMyTimeExtension).</li>
+      </ul>
+    </div>
+    <div class="item">
+      <div class="item__top"><h3>Porygon Lab <span>| Pokédex &amp; Team Management</span></h3><span class="when">Built in the 1st semester</span></div>
+      <p class="stack">Python, Flask, SQLAlchemy, JavaScript, HTML5/CSS3, Git</p>
+      <ul class="pts">
+        <li>Full-stack web application with a layered architecture for cataloging and dynamic filtering, using Flask, an ORM (SQLAlchemy) and CSV ingestion.</li>
+        <li>User authentication (session management and protected routes), favorites and team CRUD with business-rule validation.</li>
+        <li>Responsive interface with real-time search and filtering in vanilla JavaScript; requirements modeled with UML use case diagrams.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section>
+    <h2>Technical Skills</h2>
+    <dl class="skills">
+      <dt>Languages</dt><dd>TypeScript, JavaScript (ES6+), Python, Java, SQL, HTML5, CSS3</dd>
+      <dt>Front-end</dt><dd>React, Next.js (App Router), Tailwind CSS, TanStack Query, Zustand, WCAG 2.2</dd>
+      <dt>Back-end &amp; Data</dt><dd>Flask, Supabase (Postgres, RLS, RPCs, Auth, Storage), SQLAlchemy, SQLite, REST APIs</dd>
+      <dt>Testing &amp; Quality</dt><dd>Playwright, Vitest, Cucumber (BDD), Node Test Runner, ESLint, Prettier</dd>
+      <dt>Tools &amp; DevOps</dt><dd>Git, GitHub, GitHub Actions (CI/CD), Husky, Vercel, VS Code, Linux</dd>
+      <dt>Foundations</dt><dd>Requirements Engineering, Databases I, OOP with Java, Computer Networks, Business Process Management, Data Structures, UML, Scrum, Kanban</dd>
+    </dl>
+  </section>
+
+  <section class="two">
+    <div>
+      <h2>Education</h2>
+      <ul class="plain">
+        <li><strong>B.Sc. in Software Engineering</strong><span>Federal Institute of Paraíba (IFPB) · 3rd semester · Expected 2029</span></li>
+        <li><strong>Technical Degree in Commerce</strong><span>ECIT João Roberto Borges de Souza · Completed 2024</span></li>
+      </ul>
+    </div>
+    <div>
+      <h2>Certifications &amp; Languages</h2>
+      <ul class="plain">
+        <li><strong>Python Fundamentals for Data Science (64h)</strong><span>Data Science Academy · Score: 93% · 2026</span></li>
+        <li><strong>Linux Essentials</strong><span>NDG / Cisco Networking Academy · 2026</span></li>
+        <li><strong>Languages</strong><span>Portuguese (native) · English (intermediate)</span></li>
+      </ul>
+    </div>
+  </section>
+</body>
+</html>
