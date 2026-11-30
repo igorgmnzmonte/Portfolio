@@ -85,15 +85,16 @@
     repo: "Repositório",
     moreGh: "Todos os meus repositórios",
     wmtOpenLabel: "Abrir o WorthMyTime",
-    wmtAlt: "Tela da calculadora rápida do WorthMyTime, em tema escuro",
+    wmtAlt: "Home do WorthMyTime: calculadora de preços em horas de trabalho com detalhamento de financiamento",
+    wmtExtAlt: "Popup da extensão do WorthMyTime para Chrome",
     wmtSticker: "Projeto pessoal",
     wmtIndex: "02 / 2026 · Front-end · Zero dependências",
-    wmtSub: "Painel financeiro que converte preços, financiamentos e assinaturas na única moeda que você não recupera: <strong>o seu tempo</strong>.",
+    wmtSub: "Calculadora que mostra quantas horas, dias ou meses de trabalho custam uma compra, um financiamento ou as suas assinaturas: <strong>o seu tempo</strong>.",
     wmtPoints:
-      "<li>Calculadora rápida que transforma qualquer preço em horas, dias ou meses de trabalho, com base no seu salário e escala reais (5x2, 6x1, 12x36).</li>" +
-      "<li>Simulador de financiamento com <strong>juros compostos (Tabela Price)</strong>, separando o custo do bem do custo dos juros.</li>" +
-      "<li>Comparação de poder de compra entre países e controle de assinaturas que mostra quantos dias de trabalho por ano vão para mensalidades.</li>" +
-      "<li>Conta com uma <strong>extensão para Chrome</strong>, mantida em repositório próprio.</li>",
+      "<li>Converte qualquer preço em tempo de trabalho, a partir do seu salário e escala reais (5x2, 6x1, 12x36).</li>" +
+      "<li>Simulador de financiamento com <strong>juros compostos (Tabela Price)</strong>, mostrando quantos meses de trabalho vão só para os juros.</li>" +
+      "<li>Compara compras e controla assinaturas, revelando quantos dias de trabalho por ano elas consomem.</li>" +
+      "<li><strong>Extensão para Chrome (v2.0)</strong> que mostra o custo em tempo ao lado de cada preço na Amazon, Mercado Livre, Shopee e AliExpress.</li>",
     chipExt: "Extensão Chrome",
     extRepo: "Extensão Chrome",
     poryAlt: "Home do Porygon Lab: grade de Pokémon com busca, filtro por tipo e favoritos",

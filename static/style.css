@@ -337,6 +337,13 @@ h1, h2, h3, p { margin: 0; }
 .wcard--wide { grid-column: 1 / -1; display: grid; grid-template-columns: 1.15fr 1fr; }
 .wcard--wide .wcard__shot { border-bottom: 0; border-right: var(--bw) solid var(--ink); aspect-ratio: auto; min-height: 100%; }
 
+.wcard__inset {
+  position: absolute; right: 1rem; bottom: 1rem; z-index: 1;
+  width: 34% !important; height: auto !important; aspect-ratio: auto;
+  border: var(--bw) solid var(--ink); border-radius: 10px; box-shadow: var(--shadow);
+  transform: rotate(-3deg); transition: transform .4s var(--ease), filter .4s !important;
+}
+.wcard:hover .wcard__inset { transform: rotate(0deg) translateY(-4px) scale(1.04) !important; }
 .sticker {
   position: absolute; top: 1rem; right: 1rem;
   font-family: var(--f-hand); font-weight: 700; font-size: 1.4rem; line-height: 1;
