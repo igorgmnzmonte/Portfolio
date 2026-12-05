@@ -336,6 +336,9 @@ h1, h2, h3, p { margin: 0; }
 /* projeto em destaque: imagem e texto lado a lado */
 .wcard--wide { grid-column: 1 / -1; display: grid; grid-template-columns: 1.15fr 1fr; }
 .wcard--wide .wcard__shot { border-bottom: 0; border-right: var(--bw) solid var(--ink); aspect-ratio: auto; min-height: 100%; }
+/* destaque espelhado: texto à esquerda, imagem à direita */
+.wcard--flip { grid-template-columns: 1fr 1.15fr; }
+.wcard--flip .wcard__shot { order: 2; border-right: 0; border-left: var(--bw) solid var(--ink); }
 
 .wcard__inset {
   position: absolute; right: 1rem; bottom: 1rem; z-index: 1;
@@ -450,6 +453,7 @@ button.dock__item { font: inherit; padding: 0; cursor: pointer; }
   .work__grid, .rest__grid { grid-template-columns: 1fr; }
   .wcard--wide { display: flex; }
   .wcard--wide .wcard__shot { border-right: 0; border-bottom: var(--bw) solid var(--ink); aspect-ratio: 16 / 10; min-height: 0; }
+  .wcard--flip .wcard__shot { order: 0; border-left: 0; }
   .skillgroup { grid-template-columns: 1fr; gap: .7rem; align-items: start; }
   .name__line:nth-child(2) { text-shadow: 4px 4px 0 var(--ink); }
   .hero__note { display: none; }

@@ -78,7 +78,7 @@
       "<li>Escuta ativa, gestão de prioridades e adaptabilidade sob pressão.</li>",
 
     workEyebrow: "04 — Projetos",
-    workTitle: "Três coisas que valem abrir.",
+    workTitle: "Quatro coisas que valem abrir.",
     live: "Ver no ar",
     more: "Ver mais",
     less: "Ver menos",
@@ -88,7 +88,7 @@
     wmtAlt: "Home do WorthMyTime: calculadora de preços em horas de trabalho com detalhamento de financiamento",
     wmtExtAlt: "Popup da extensão do WorthMyTime para Chrome",
     wmtSticker: "Projeto pessoal",
-    wmtIndex: "02 / 2026 · Front-end · Zero dependências",
+    wmtIndex: "03 / 2026 · Front-end · Zero dependências",
     wmtSub: "Calculadora que mostra quantas horas, dias ou meses de trabalho custam uma compra, um financiamento ou as suas assinaturas: <strong>o seu tempo</strong>.",
     wmtPoints:
       "<li>Converte qualquer preço em tempo de trabalho, a partir do seu salário e escala reais (5x2, 6x1, 12x36).</li>" +
@@ -106,9 +106,19 @@
       "<li>Controle de acesso <strong>RBAC</strong>, <strong>2FA (TOTP)</strong> e fluxo de reservas com <em>hold</em> temporário.</li>" +
       "<li>Central de Notificações e Painel de KPIs com agregação via <strong>RPCs no Supabase Postgres</strong>.</li>" +
       "<li><strong>CI/CD</strong> com GitHub Actions e Husky; testes unitários, BDD com Cucumber, E2E com Playwright e WCAG 2.2 AA.</li>",
+    ggOpenLabel: "Abrir o site do GlyphGrab",
+    ggAlt: "Site do GlyphGrab: um terminal remoto com uma linha de erro selecionada e a notificação Texto copiado",
+    ggSticker: "Open source",
+    ggIndex: "02 / 2026 · Desktop · Windows e Linux",
+    ggSub: "App de bandeja que copia texto de qualquer ponto da tela com OCR: abas do Guacamole, VMs e consoles remotos onde o <strong>Ctrl+C está bloqueado</strong>.",
+    ggPoints:
+      "<li><strong>OCR offline</strong> com tesseract.js em inglês e português: sem nuvem e sem telemetria.</li>" +
+      "<li>Captura de tela por plataforma: Windows, <strong>Wayland</strong> (Hyprland, KDE, GNOME) e X11, em monitores com escalas diferentes.</li>" +
+      "<li><strong>Electron</strong> endurecido (isolamento de contexto, sandbox); testes e um <strong>CI</strong> que gera o .exe, o .AppImage e o .pacman a cada release.</li>",
+    ggDownload: "Baixar",
     poryOpenLabel: "Abrir o repositório do Porygon Lab",
     porySticker: "1º período!",
-    poryIndex: "03 / 2026 · Full Stack · 1º período",
+    poryIndex: "04 / 2026 · Full Stack · 1º período",
     porySub: "Pokédex e gerenciamento de times. Meu primeiro sistema completo, feito ainda no <strong>1º período</strong> do curso.",
     poryPoints:
       "<li>Arquitetura em camadas com <strong>Flask</strong>, <strong>SQLAlchemy</strong> e ingestão de CSVs.</li>" +

@@ -19,6 +19,8 @@ h2 {
   display: inline-block; font-size: 9pt; letter-spacing: 0; text-transform: uppercase; font-variant-ligatures: none;
   background: #161616; color: #fff; padding: .6mm 2.4mm; border-radius: 1.5mm; margin-bottom: 2.4mm;
 }
+/* o título da seção nunca fica sozinho no fim da página */
+h2 { display: table; break-after: avoid; }
 .summary { text-align: justify; }
 
 .item { margin-bottom: 3.2mm; break-inside: avoid; }
