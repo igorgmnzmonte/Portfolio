@@ -220,7 +220,7 @@
         </header>
 
         <div class="work__grid">
-          <article class="card wcard wcard--wide">
+          <article class="card wcard">
             <a class="wcard__shot" href="https://sira-jet.vercel.app" target="_blank" rel="noopener" aria-label="Open SIRA in production" data-i18n-attr="aria-label:siraOpenLabel">
               <img src="images/sira.jpg" alt="SIRA login screen, IFPB's reservation system" data-i18n-attr="alt:siraAlt" width="1200" height="750" loading="lazy">
               <span class="sticker" data-i18n="siraSticker">Live</span>
@@ -229,11 +229,14 @@
               <p class="wcard__index">01 / 2026 · Full Stack</p>
               <h3>SIRA</h3>
               <p class="wcard__sub" data-i18n="siraSub">Room and equipment reservation system for IFPB, in production.</p>
-              <ul class="job__points" data-i18n="siraPoints">
-                <li><strong>RBAC</strong> access control, <strong>2FA (TOTP)</strong> and a reservation flow with temporary <em>holds</em>.</li>
-                <li>Notification Center and KPI Dashboard with aggregation through <strong>Supabase Postgres RPCs</strong>.</li>
-                <li><strong>CI/CD</strong> with GitHub Actions and Husky; unit tests, BDD with Cucumber, E2E with Playwright and WCAG 2.2 AA.</li>
-              </ul>
+              <details class="more">
+                <summary><span class="more__open" data-i18n="more">See more</span><span class="more__close" data-i18n="less">See less</span></summary>
+                <ul class="job__points" data-i18n="siraPoints">
+                  <li><strong>RBAC</strong> access control, <strong>2FA (TOTP)</strong> and a reservation flow with temporary <em>holds</em>.</li>
+                  <li>Notification Center and KPI Dashboard with aggregation through <strong>Supabase Postgres RPCs</strong>.</li>
+                  <li><strong>CI/CD</strong> with GitHub Actions and Husky; unit tests, BDD with Cucumber, E2E with Playwright and WCAG 2.2 AA.</li>
+                </ul>
+              </details>
               <ul class="chips chips--sm"><li>Next.js 16</li><li>React 19</li><li>TypeScript</li><li>Supabase</li><li>Tailwind</li><li>Playwright</li></ul>
               <div class="wcard__links">
                 <a class="btn btn--sm btn--ink" href="https://sira-jet.vercel.app" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true" class="stroke"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg><span data-i18n="live">Live site</span></a>
@@ -242,7 +245,7 @@
             </div>
           </article>
 
-          <article class="card wcard wcard--wide wcard--flip">
+          <article class="card wcard">
             <a class="wcard__shot" href="https://igorgmnzmonte.github.io/glyphgrab/" target="_blank" rel="noopener" aria-label="Open the GlyphGrab site" data-i18n-attr="aria-label:ggOpenLabel">
               <img src="images/glyphgrab.jpg" alt="GlyphGrab site: a remote terminal with a selected error line and the Text copied notification" data-i18n-attr="alt:ggAlt" width="1200" height="750" loading="lazy">
               <span class="sticker sticker--tilt" data-i18n="ggSticker">Open source</span>
@@ -251,11 +254,14 @@
               <p class="wcard__index" data-i18n="ggIndex">02 / 2026 · Desktop · Windows and Linux</p>
               <h3>GlyphGrab</h3>
               <p class="wcard__sub" data-i18n="ggSub">Tray app that copies text from anywhere on screen with OCR: Guacamole tabs, VMs and remote consoles where <strong>Ctrl+C is blocked</strong>.</p>
-              <ul class="job__points" data-i18n="ggPoints">
-                <li><strong>Offline OCR</strong> with tesseract.js in English and Portuguese: no cloud, no telemetry.</li>
-                <li>Screen capture per platform: Windows, <strong>Wayland</strong> (Hyprland, KDE, GNOME) and X11, across monitors with different scaling.</li>
-                <li>Hardened <strong>Electron</strong> (context isolation, sandbox); tests and a <strong>CI</strong> that builds the .exe, .AppImage and .pacman on every release.</li>
-              </ul>
+              <details class="more">
+                <summary><span class="more__open" data-i18n="more">See more</span><span class="more__close" data-i18n="less">See less</span></summary>
+                <ul class="job__points" data-i18n="ggPoints">
+                  <li><strong>Offline OCR</strong> with tesseract.js in English and Portuguese: no cloud, no telemetry.</li>
+                  <li>Screen capture per platform: Windows, <strong>Wayland</strong> (Hyprland, KDE, GNOME) and X11, across monitors with different scaling.</li>
+                  <li>Hardened <strong>Electron</strong> (context isolation, sandbox); tests and a <strong>CI</strong> that builds the .exe, .AppImage and .pacman on every release.</li>
+                </ul>
+              </details>
               <ul class="chips chips--sm"><li>Electron</li><li>Node.js</li><li>tesseract.js</li><li>Wayland</li><li>GitHub Actions</li></ul>
               <div class="wcard__links">
                 <a class="btn btn--sm btn--ink" href="https://igorgmnzmonte.github.io/glyphgrab/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true" class="stroke"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg><span data-i18n="live">Live site</span></a>
